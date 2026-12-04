@@ -29,6 +29,7 @@ ManabiDojo is built for self-directed Japanese learners — from casual anime fa
 - [Pricing](https://manabidojo.com/pricing): monthly, yearly and lifetime plans, free trial
 - [Supported Shows](https://manabidojo.com/supported-shows): every Crunchyroll series the Video extension currently supports
 - [WaniKani Integration](https://manabidojo.com/wanikani): the free, unofficial WaniKani integration in the anime extension (no furigana over known words, leeches underlined, WaniKani stages in the word popup, episode kanji coverage)
+- [For Duolingo Learners](https://manabidojo.com/duolingo): for learners on Duolingo's Japanese course, a check on 12 words from the first episode of a show, how many words an anime takes across the measured shows, and how to start watching beside the lessons (ManabiDojo is not affiliated with Duolingo)
 - [Academy Courses](https://manabidojo.com/courses): every Academy course, one show each with a lesson per episode and the words each lesson teaches
 - [Blog](https://manabidojo.com/blog): guides on learning Japanese through immersion, product updates
 - [Changelog](https://manabidojo.com/changelog): release notes
